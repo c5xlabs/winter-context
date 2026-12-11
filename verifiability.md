@@ -12,6 +12,9 @@ Run from this repository's worktree root.
 | `winter-context:markdown-format` | `npx --yes dprint@0.55.2 check` |
 | `winter-context:markdown-lint`   | `uvx rumdl@0.2.54 check .`      |
 
+[CI](./.github/workflows/check.yml) runs both on every pull request and on `master`. Change a tool version in both
+files.
+
 The tools require network access on first acquisition and use their caches afterward. Formatting is applied with
 `npx --yes dprint@0.55.2 fmt`.
 
