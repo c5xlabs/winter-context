@@ -9,7 +9,7 @@ Every stable release is first published as a candidate, a prerelease. The stable
 only difference from the latest candidate's commit is the version, so what ships as stable is what was exercised as a
 candidate. Any other difference means a new candidate, not a stable release.
 
-A candidate that failed a required check, or was never announced, is not promoted. The next candidate replaces it.
+A candidate that failed a required check is not promoted. The next candidate supersedes it.
 
 ## Change notes (`wctx:release-change-notes`)
 
@@ -121,21 +121,21 @@ published, without a live deployment or publishing credentials.
 Every release runs these checks. All but the last complete before anything is published, and a failure in any of them
 publishes nothing.
 
-| Check               | A release fails when                                                                                             |
-| ------------------- | ---------------------------------------------------------------------------------------------------------------- |
-| Tag and version     | the tag is not a `wctx:release-tags` form, or the package or executable version disagrees with it                |
-| Promotion           | a stable tag's commit differs from the latest published candidate's in anything but the version                  |
-| No replacement      | the version has already been published                                                                           |
-| Layout and checksum | an asset's name, format, contents, or checksum deviates from `wctx:release-asset-layout`                         |
-| Packaged smoke      | the executable extracted from a target's archive fails to run there, or misses the runtime baseline              |
-| Sample exclusion    | a product with a development-only sample packages it, or runtime settings or `PATH` can enable it once installed |
-| Formula             | the Homebrew formula fails to install, upgrade, run, or uninstall from a throwaway tap                           |
-| Post-announce       | a published asset fails to download, match its checksum, or verify its attestation                               |
+| Check               | A release fails when                                                                                                                       |
+| ------------------- | ------------------------------------------------------------------------------------------------------------------------------------------ |
+| Tag and version     | the tag is not a `wctx:release-tags` form, or the package or executable version disagrees with it                                          |
+| Promotion           | a stable tag's commit differs from the latest published candidate's in anything but the version, or that candidate failed a required check |
+| No replacement      | the version has already been published                                                                                                     |
+| Layout and checksum | an asset's name, format, contents, or checksum deviates from `wctx:release-asset-layout`                                                   |
+| Packaged smoke      | the executable extracted from a target's archive fails to run there, or misses the runtime baseline                                        |
+| Sample exclusion    | a product with a development-only sample packages it, or runtime settings or `PATH` can enable it once installed                           |
+| Formula             | the Homebrew formula fails to install, upgrade, run, or uninstall from a throwaway tap                                                     |
+| Post-publish        | a published asset fails to download, match its checksum, or verify its attestation                                                         |
 
 Packaged smoke runs on every target and reports the tagged version; under `wctx:release-runtime-baseline` it fails a
 Linux executable with a dynamic dependency and a macOS executable with no signature or the wrong minimum. The formula
 check runs in a controlled Homebrew environment, never a developer's installation, and its formula references only the
 assets and checksums of the release being checked.
 
-A published version is never replaced with different assets. When post-announce verification fails, the release stays as
+A published version is never replaced with different assets. When post-publish verification fails, the release stays as
 published and a new candidate supersedes it.
