@@ -28,4 +28,7 @@ separately; record the scenario and run count with the delivery evidence, not in
 ## Delivery
 
 Use Conventional Commits with a subsystem scope, or `winter-context` for a cross-cutting change. The default branch is
-`master`. Maintainers rebase onto the current upstream before pushing; outside contributors open a pull request.
+`master`, and its history is linear.
+
+Repository admins may push to `master` directly, rebased onto the current upstream. Everyone else, the Blizzard hub
+included, lands through a pull request, merged by rebase once the `markdown` check passes. No approval is required.
