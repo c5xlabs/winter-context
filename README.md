@@ -5,17 +5,19 @@ reviewer uses to judge the result.
 
 Keeping the shared conventions in one repository lets applications build on the same engineering foundation without
 maintaining their own copies. It derives from [winter-canon](https://github.com/paul-gross/winter-canon), which governs
-how agent context is written and organized; this repository supplies the conventions for application code and tests.
+how agent context is written and organized; this repository supplies the conventions for application code, tests, and
+releases.
 
 ## Start here
 
 [`index.md`](./index.md) is the front door. Follow the route matching the change you are designing, implementing, or
 reviewing rather than reading the whole tree.
 
-| Directory                                | When to read                                                            |
+| Route                                    | When to read                                                            |
 | ---------------------------------------- | ----------------------------------------------------------------------- |
 | [architecture/](./architecture/index.md) | Deciding where behavior belongs or how a boundary should work           |
 | [standards/](./standards/index.md)       | Writing tests or judging whether they establish the behavior they claim |
+| [release.md](./release.md)               | Versioning, packaging, or publishing a product release                  |
 
 ## How applications use it
 
