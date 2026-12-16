@@ -13,11 +13,12 @@ releases.
 [`index.md`](./index.md) is the front door. Follow the route matching the change you are designing, implementing, or
 reviewing rather than reading the whole tree.
 
-| Route                                    | When to read                                                            |
-| ---------------------------------------- | ----------------------------------------------------------------------- |
-| [architecture/](./architecture/index.md) | Deciding where behavior belongs or how a boundary should work           |
-| [standards/](./standards/index.md)       | Writing tests or judging whether they establish the behavior they claim |
-| [release.md](./release.md)               | Versioning, packaging, or publishing a product release                  |
+| Route                                       | When to read                                                            |
+| ------------------------------------------- | ----------------------------------------------------------------------- |
+| [architecture/](./architecture/index.md)    | Deciding where behavior belongs or how a boundary should work           |
+| [standards/](./standards/index.md)          | Writing tests or judging whether they establish the behavior they claim |
+| [documentation/](./documentation/readme.md) | Writing a repository's README                                           |
+| [release.md](./release.md)                  | Versioning, packaging, or publishing a product release                  |
 
 ## How applications use it
 
