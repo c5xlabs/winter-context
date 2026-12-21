@@ -18,8 +18,9 @@ An import hidden behind a type-only condition, deferred load, or local function 
 resolved by moving a shared concept lower or coordination higher, not by hiding when the import occurs.
 
 Enforce dependency direction and private boundaries through the language's visibility mechanisms or repository-owned
-architecture checks. Where a custom check supplies enforcement, prove that a deliberate forbidden crossing fails it. The
-application's guidance owns its concrete graph and the verification method that checks it.
+architecture checks. A custom check that supplies enforcement proves it detects a forbidden crossing
+(`wctx:regression-sensitivity`). The application's guidance owns its concrete graph and the verification method that
+checks it.
 
 ## Internal visibility (`wctx:internal-visibility`)
 

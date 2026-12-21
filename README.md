@@ -1,52 +1,29 @@
-# winter-context
+# ❄️ winter-context
 
-**Shared engineering conventions for Winter and Blizzard applications** — the guidance an agent builds against and a
-reviewer uses to judge the result.
+Engineering governance for the applications of the Winter suite: one shared standard that their agents build to and
+their reviewers judge against, so every application is engineered the same way. It is not an extension a workspace
+adopts for a capability; the applications below follow it.
 
-Keeping the shared conventions in one repository lets applications build on the same engineering foundation without
-maintaining their own copies. It derives from [winter-canon](https://github.com/c5xlabs/winter-canon), which governs
-how agent context is written and organized; this repository supplies the conventions for application code, tests, and
-releases.
+## 🎯 What it governs
 
-## Start here
+- **[winter](https://github.com/c5xlabs/winter)**: the platform of agentic development tools, which installs and runs
+  the others
+- **[winter-workspace](https://github.com/c5xlabs/winter-workspace)**: an agentic development workspace, where agents
+  create and manage their own environments
+- **[winter-fleet](https://github.com/paul-gross/blizzard)**: orchestration for autonomous fleets of coding agents
 
-[`index.md`](./index.md) is the front door. Follow the route matching the change you are designing, implementing, or
-reviewing rather than reading the whole tree.
+Its repository conventions apply to every Winter repository its maintainers write; extensions that others write for
+Winter are theirs to govern. What is particular to one application stays in that application's own context.
 
-| Route                                       | When to read                                                            |
-| ------------------------------------------- | ----------------------------------------------------------------------- |
-| [architecture/](./architecture/index.md)    | Deciding where behavior belongs or how a boundary should work           |
-| [standards/](./standards/index.md)          | Writing tests or judging whether they establish the behavior they claim |
-| [documentation/](./documentation/readme.md) | Writing a repository's README                                           |
-| [release.md](./release.md)                  | Versioning, packaging, or publishing a product release                  |
+## 🏔️ Governed by
 
-## How applications use it
-
-An application's canonical context points to this repository's entry point. That context can live in a separate
-`{name}-context` repository or in the application's own `./context`; the workspace operator chooses the locations and
-makes this repository and `winter-canon` available.
-
-The workspace keeps the shared context current. Applications consume that context rather than pinning, fetching, or
-placing governance copies themselves. Each application adopts it deliberately: making the repository available does not
-migrate existing consumers or retire their context.
-
-Rules carry stable `wctx:` ids so guidance, source comments, and review findings can name the convention they rely on.
-[`CONTRIBUTING.md`](./CONTRIBUTING.md) owns the citation scheme.
-
-## What stays with the application
-
-Shared conventions are not a complete application harness. The application's context describes its own domain and
-concrete architecture, and supplies the verification methods, workflows, and reference implementations that go with its
-code. `winter-canon:/harness-structure.md` defines the expected shape of that harness.
-
-Language- and application-specific guidance has its own routes. The shared rules do not choose a DI framework, test
-runner, class syntax, or directory spelling for every consumer.
+- **[winter-canon](https://github.com/c5xlabs/winter-canon)**: universal conventions for agent-facing markdown and
+  harness structure, which these rules are written to
 
 ## Contributing
 
-Changes target a convention directly. Read [`CONTRIBUTING.md`](./CONTRIBUTING.md) before editing and
-[`verifiability.md`](./verifiability.md) for the checks that verify this repository itself, rather than an application
-that consumes it.
+winter-context is built by the [Winter Fleet](https://github.com/paul-gross/blizzard), whose agents write and land its
+changes. Ideas and suggestions are very welcome. [CONTRIBUTING.md](./CONTRIBUTING.md) says how a change lands here.
 
 ## License
 

@@ -12,7 +12,7 @@ Run from this repository's worktree root.
 | `winter-context:markdown-format` | `npx --yes dprint@0.55.2 check` |
 | `winter-context:markdown-lint`   | `uvx rumdl@0.2.54 check .`      |
 
-[CI](./.github/workflows/check.yml) runs both on every pull request and on `master`. Change a tool version in both
+[CI](../../.github/workflows/check.yml) runs both on every pull request and on `master`. Change a tool version in both
 files.
 
 The tools require network access on first acquisition and use their caches afterward. Formatting is applied with
@@ -22,12 +22,21 @@ The tools require network access on first acquisition and use their caches after
 
 ### References (`winter-context:manual-references`)
 
-Starting from [index.md](./index.md), follow every routing branch. Check that every rule leaf is reached, every local
-link and anchor resolves, and every `wctx:` citation has exactly one defining heading.
+Starting from [index.md](../../index.md), follow every routing branch. Check that every rule leaf is reached, every
+local link and anchor resolves, and every `wctx:` citation has exactly one defining heading.
 
-Resolve foreign canon references against the operator's available `winter-canon`. Check that shared rules carry no
-consumer-specific paths, language-specific mandates, or claims that an application gate already exists. A pass leaves no
-broken reference, unreachable rule, duplicate definition, or misleading enforcement claim.
+Resolve foreign canon references against the operator's available `winter-canon`. A pass leaves no broken reference,
+unreachable rule, or duplicate definition.
+
+### Self-conformance (`winter-context:manual-self-conformance`)
+
+Hold this repository to the conventions it ships and to its own authoring rules. Check every rule against the "Scope of
+a rule" and "Enforcement" sections of [authoring.md](../authoring.md). Check `README.md` against `wctx:readme-common`
+and `wctx:readme-governance`, and `CONTRIBUTING.md` against `wctx:contributing-shape`. Read the repository's GitHub
+settings with `gh api repos/c5xlabs/winter-context` and `gh api repos/c5xlabs/winter-context/rulesets`, and check that
+they enforce exactly the delivery `CONTRIBUTING.md` declares, under `wctx:delivery-declared`. Check the GitHub
+description and topics against `wctx:github-description` and `wctx:github-topics`. A pass leaves no rule, section,
+setting, or topic that departs from the rule it falls under.
 
 ### Behavior (`winter-context:manual-cold-eval`)
 

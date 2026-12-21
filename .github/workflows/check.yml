@@ -20,7 +20,7 @@ jobs:
       - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
         with:
           enable-cache: false
-      # The commands of verifiability.md, at the same versions.
+      # The commands of context/verification/matrix.md, at the same versions.
       - name: dprint
         run: npx --yes dprint@0.55.2 check
       - name: rumdl

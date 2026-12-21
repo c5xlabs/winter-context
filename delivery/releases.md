@@ -1,7 +1,6 @@
 # Releases
 
-How a command-line product is versioned, packaged, checked, and published. Each product implements these rules in its
-own repository and cites them by id; its own guidance holds the procedure and tooling, and does not restate the policy.
+How a command-line product is versioned, packaged, checked, and published.
 
 ## Candidate, then stable (`wctx:release-candidate-first`)
 
@@ -109,9 +108,10 @@ They do not change this baseline, and the baseline does not imply that every pro
 
 ## Release tooling stays with the product (`wctx:release-tooling-ownership`)
 
-Each product implements its release checks, change-note tooling, and release workflow in its own repository. Its release
-needs no other product's repository, workflow, or credentials, and its ordinary build and test checks need neither the
-release pipeline nor publishing credentials.
+Each product implements these rules in its own repository and cites them by id; its own guidance holds the procedure and
+tooling, and does not restate the policy. Its release checks, change-note tooling, and release workflow live in its own
+repository. Its release needs no other product's repository, workflow, or credentials, and its ordinary build and test
+checks need neither the release pipeline nor publishing credentials.
 
 The checks are code with their own tests. A test shows that each failing check stops the release before anything is
 published, without a live deployment or publishing credentials.

@@ -18,9 +18,9 @@ A use-case service orchestrates: it obtains inputs, reads the clock, calls the m
 A controller translates external input, resolves identifiers, invokes the use case, and maps its outcome to the external
 contract. It does not decide a concept's legal transitions or perform its mutations directly.
 
-Choosing what to load, coordinating writes, and handling a lost write race are orchestration. The adapter enforces
-freshness and persistence constraints; it does not restate the business rule. A model carrying state while a service
-branches on that state to decide legality is a rule in the wrong place.
+Choosing what to load, coordinating writes, and handling a lost write race are orchestration. The adapter refuses stale
+writes (`wctx:write-freshness`) and enforces persistence constraints; it does not restate the business rule. A model
+carrying state while a service branches on that state to decide legality is a rule in the wrong place.
 
 ## Dependency inversion (`wctx:dependency-inversion`)
 

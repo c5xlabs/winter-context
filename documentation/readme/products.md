@@ -1,20 +1,19 @@
-# README files
+# Products
 
-A README is the front page of a repository for someone deciding whether to use what it holds. Every repository's README
-has the same shape, so a reader who has seen one knows where to look in the next. Contributor guidance belongs in the
-repository's agent context, not here; the README links to it from one section near the end.
+A README is the front page of a repository for someone deciding whether to use what it holds. Every product's README has
+the same shape, so a reader who has seen one knows where to look in the next.
 
 ## Shape (`wctx:readme-shape`)
 
-The title is `# ❄️ <repository name>`. Under it, one paragraph says what the product is and what it does for the reader.
-A second paragraph that restates it means the first is too vague. There is no `## Overview`. When a published
-documentation site covers the product, a line linking it follows the lede, before the first section:
+A product's README follows `wctx:readme-common`. Under the title, one paragraph says what the product is and what it
+does for the reader. A second paragraph that restates it means the first is too vague. There is no `## Overview`. When a
+published documentation site covers the product, a line linking it follows the lede, before the first section:
 
 ```markdown
 📚 **Documentation:** <https://docs.example.com/>
 ```
 
-Sections follow, in this order, each heading starting with an emoji:
+Sections follow, in this order, before the closing sections:
 
 | Section              | When                                                                                                        |
 | -------------------- | ----------------------------------------------------------------------------------------------------------- |
@@ -23,19 +22,14 @@ Sections follow, in this order, each heading starting with an emoji:
 | `## ⚙️ Configuration` | It has settings the reader sets: configuration keys, environment variables                                  |
 | `## 🧩 How it works` | Its mechanics are not obvious from the features                                                             |
 | Others               | As the product needs, such as `## ⌨️ Usage` or `## 🧭 Principles`                                            |
-| `## Contributing`    | How someone can contribute                                                                                  |
-| `## License`         | Always last                                                                                                 |
 
-Skip a section that does not apply rather than reordering the rest. `Contributing` and `License` take no emoji. A new
-section's emoji is a concrete thing (🧭 for principles, not 💡), not one the table already uses, and may lean on the
-winter motif (🏔️, 🌨️, 🪵).
-
-Link another repository by its full URL, never by bare name.
+Skip a section that does not apply rather than reordering the rest.
 
 ## Content (`wctx:readme-content`)
 
-Installation tells the reader how to install, and stops. What the install puts where, and what becomes available
-afterwards, belongs in the product's own guidance.
+Installation tells the reader how to install, and stops. A Winter extension's Installation takes the form in
+[winter-extension.md](./winter-extension.md). What the install puts where, and what becomes available afterwards,
+belongs in the product's own guidance.
 
 A README describes the product at the level a new user needs. Per-command behavior, edge cases, and exhaustive
 references belong in the product's help or guidance, and the README points there. A fact the README is the only home
@@ -66,7 +60,7 @@ repositories expect.
 
 ## Contributing
 
-Read [AGENTS.md](./AGENTS.md).
+winter-github is built by the [Winter Fleet](https://github.com/paul-gross/blizzard), ...
 
 ## License
 

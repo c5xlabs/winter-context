@@ -1,5 +1,5 @@
 name = "winter-context"
 prefix = "context"
-description = "Shared engineering governance — read when designing or reviewing application boundaries, writing tests, versioning or releasing a product, or resolving a cited wctx: rule id."
+description = "Engineering governance for the Winter suite — read when designing, building, testing, reviewing, or releasing a Winter application, setting up, documenting, or presenting a Winter repository on GitHub, or resolving a cited wctx: rule id."
 requires = ["winter-canon"]
 load = "lazy"
