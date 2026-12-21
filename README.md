@@ -4,7 +4,7 @@
 reviewer uses to judge the result.
 
 Keeping the shared conventions in one repository lets applications build on the same engineering foundation without
-maintaining their own copies. It derives from [winter-canon](https://github.com/paul-gross/winter-canon), which governs
+maintaining their own copies. It derives from [winter-canon](https://github.com/c5xlabs/winter-canon), which governs
 how agent context is written and organized; this repository supplies the conventions for application code, tests, and
 releases.
 
