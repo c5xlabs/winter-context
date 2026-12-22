@@ -22,6 +22,6 @@ Contributor guidance is not in the README; the Contributing section is the same 
 with the repository's name, and links its `CONTRIBUTING.md`:
 
 ```markdown
-<name> is built by the [Winter Fleet](https://github.com/paul-gross/blizzard), whose agents write and land its changes.
+<name> is built by the [Winter Fleet](https://github.com/c5xlabs/winter-fleet), whose agents write and land its changes.
 Ideas and suggestions are very welcome. [CONTRIBUTING.md](./CONTRIBUTING.md) says how a change lands here.
 ```

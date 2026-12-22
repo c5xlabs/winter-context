@@ -60,7 +60,7 @@ repositories expect.
 
 ## Contributing
 
-winter-github is built by the [Winter Fleet](https://github.com/paul-gross/blizzard), ...
+winter-github is built by the [Winter Fleet](https://github.com/c5xlabs/winter-fleet), ...
 
 ## License
 

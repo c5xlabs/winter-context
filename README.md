@@ -11,7 +11,7 @@ lint.
   the others
 - **[winter-workspace](https://github.com/c5xlabs/winter-workspace)**: an agentic development workspace, where agents
   create and manage their own environments
-- **[winter-fleet](https://github.com/paul-gross/blizzard)**: orchestration for autonomous fleets of coding agents
+- **[winter-fleet](https://github.com/c5xlabs/winter-fleet)**: orchestration for autonomous fleets of coding agents
 
 Its repository conventions apply to every Winter repository its maintainers write; extensions that others write for
 Winter are theirs to govern. What is particular to one application stays in that application's own context.
@@ -23,7 +23,7 @@ Winter are theirs to govern. What is particular to one application stays in that
 
 ## Contributing
 
-winter-context is built by the [Winter Fleet](https://github.com/paul-gross/blizzard), whose agents write and land its
+winter-context is built by the [Winter Fleet](https://github.com/c5xlabs/winter-fleet), whose agents write and land its
 changes. Ideas and suggestions are very welcome. [CONTRIBUTING.md](./CONTRIBUTING.md) says how a change lands here.
 
 ## License
