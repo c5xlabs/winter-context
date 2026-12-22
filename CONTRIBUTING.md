@@ -1,5 +1,9 @@
 # Contributing
 
+## Read first
+
+- [context/authoring.md](./context/authoring.md): writing or changing a rule
+
 ## Delivery
 
 - **Landing**: pull request, with bypass. Repository admins push to `master` directly, rebased onto the current

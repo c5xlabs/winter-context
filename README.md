@@ -28,4 +28,5 @@ changes. Ideas and suggestions are very welcome. [CONTRIBUTING.md](./CONTRIBUTIN
 
 ## License
 
-Functional Source License 1.1 with an Apache License 2.0 future license. See [LICENSE](./LICENSE).
+Source-available under the Functional Source License 1.1 (FSL-1.1-ALv2). Each version converts to Apache License 2.0 two
+years after it is made available. See [LICENSE](./LICENSE).

@@ -34,7 +34,7 @@ checks advisory. A repository that lands by direct push names the checks a maint
 
 ## Declared and enforced (`wctx:delivery-declared`)
 
-Each repository makes one choice per dimension above and states it, with its reason, in its `CONTRIBUTING.md`
+Each public repository makes one choice per dimension above and states it, with its reason, in its `CONTRIBUTING.md`
 (`wctx:contributing-shape`). The forge settings enforce exactly the declared choices: the merge methods it allows, its
 branch rules, its required checks, and who may bypass them. A setting the policy does not call for is turned off, so the
 policy a reader finds in `CONTRIBUTING.md` is the one the forge applies.
