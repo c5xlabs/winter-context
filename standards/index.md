@@ -5,3 +5,4 @@ Shared conformance standards for finished changes. Parent: [../index.md](../inde
 | File                                   | When to read                                                          |
 | -------------------------------------- | --------------------------------------------------------------------- |
 | [testing/index.md](./testing/index.md) | Adding tests, designing fixtures, or evaluating verification evidence |
+| [rust.md](./rust.md)                   | Writing or reviewing Rust                                             |

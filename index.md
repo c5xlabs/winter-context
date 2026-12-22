@@ -6,7 +6,7 @@ Conventions for the applications of the Winter suite, and for every Winter repos
 | File                                               | When to read                                                                                                                                       |
 | -------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------- |
 | [architecture/index.md](./architecture/index.md)   | Designing, implementing, or reviewing application structure or a boundary crossing                                                                 |
-| [standards/index.md](./standards/index.md)         | Writing or reviewing tests and judging whether they prove a change                                                                                 |
+| [standards/index.md](./standards/index.md)         | Writing or reviewing Rust or tests, and judging whether tests prove a change                                                                       |
 | [documentation/index.md](./documentation/index.md) | Writing or reviewing a README, product documentation, a `CONTRIBUTING.md`, or a repository's GitHub description and topics                         |
 | [agent-context/index.md](./agent-context/index.md) | Writing or reviewing a skill, an agent, an extension's entry point, or a reference that crosses repositories, or resolving a markdown lint finding |
 | [delivery/index.md](./delivery/index.md)           | Choosing or configuring how changes land in a repository, or releasing a product                                                                   |
