@@ -36,8 +36,8 @@ a rule" and "Enforcement" sections of [authoring.md](../authoring.md). Check `RE
 and `wctx:readme-governance`, and `CONTRIBUTING.md` against `wctx:contributing-shape`. Read the repository's GitHub
 settings with `gh api repos/c5xlabs/winter-context` and `gh api repos/c5xlabs/winter-context/rulesets`, and check that
 they enforce exactly the delivery `CONTRIBUTING.md` declares, under `wctx:delivery-declared`. Check the GitHub
-description and topics against `wctx:github-description` and `wctx:github-topics`. A pass leaves no rule, section,
-setting, or topic that departs from the rule it falls under.
+description, homepage, and topics against `wctx:github-description`, `wctx:github-homepage`, and `wctx:github-topics`. A
+pass leaves no rule, section, setting, or topic that departs from the rule it falls under.
 
 ### Behavior (`winter-context:manual-cold-eval`)
 
