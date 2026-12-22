@@ -6,10 +6,10 @@ needs.
 
 ## Scope of a rule
 
-The rules in `architecture/` and `standards/` stay independent of language and application topology. A concrete
-realization belongs in separately routed language or application guidance, not in an exception naming one consumer
-inside a shared rule. Such a rule may be conditional on a real concern, such as a multi-repository atomic write; it does
-not require applications to invent that concern.
+The rules in `architecture/` and `standards/` stay independent of application topology, and of language except in a file
+named for one, such as `standards/rust.md`. A concrete realization belongs in such a file or in the application's own
+guidance, not in an exception naming one consumer inside a shared rule. A shared rule may be conditional on a real
+concern, such as a multi-repository atomic write; it does not require applications to invent that concern.
 
 The rules in `agent-context/`, `delivery/`, and `documentation/` are contracts of the Winter suite, and they name the
 Winter tools, paths, and repositories they bind.
