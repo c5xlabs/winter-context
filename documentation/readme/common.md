@@ -5,11 +5,13 @@ next.
 
 ## Shared rules (`wctx:readme-common`)
 
-The title is `# ❄️ <repository name>`, and one lede paragraph follows it. Each section heading between the lede and the
-closing sections starts with an emoji: a concrete thing (🧭 for principles, not 💡), not one another section of the same
-README uses, and it may lean on the winter motif (🏔️, 🌨️, 🪵).
+The title is `# ❄️ <repository name>`, or the product's own name when it has one, such as `# ❄️ Winter`. One lede
+paragraph follows it. A product may open with a demo instead (`wctx:readme-demo-opener`). Each section heading between
+the lede and the closing sections starts with an emoji: a concrete thing (🧭 for principles, not 💡), not one another
+section of the same README uses, and it may lean on the winter motif (🏔️, 🌨️, 🪵).
 
-Link another repository by its full URL, never by bare name.
+Link another repository by its full URL, never by bare name. An image has alt text that says what it shows, and light
+and dark versions in a `<picture>` when one version would be hard to read on the other theme.
 
 Two closing sections end every README, in this order and without an emoji:
 
