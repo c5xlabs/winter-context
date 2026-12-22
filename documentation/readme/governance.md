@@ -17,8 +17,9 @@ before the closing sections:
 | `## 🎯 What it governs` | Each governed application by full URL, and that what is particular to an application stays in its own context |
 | `## 🏔️ Governed by`      | The governance this repository's own rules are written to, by full URL                                        |
 
-The README says what the governance is for, never what it contains: no list of the topics, areas, or rules it holds.
-When it points into the rules, it links the entry router rather than reproducing its routes.
+The README says what the governance is for, never what it contains: no list of the topics, areas, or rules it holds. If
+installing it changes what a workspace runs, such as by adding lint checks, the lede says so in a sentence. When it
+points into the rules, it links the entry router rather than reproducing its routes.
 
 ## Example
 

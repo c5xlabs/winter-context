@@ -2,7 +2,8 @@
 
 Engineering governance for the applications of the Winter suite: one shared standard that their agents build to and
 their reviewers judge against, so every application is engineered the same way. It is not an extension a workspace
-adopts for a capability; the applications below follow it.
+adopts for a capability; the applications below follow it. Installing it does add its Markdown checks to the workspace's
+lint.
 
 ## 🎯 What it governs
 

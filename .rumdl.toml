@@ -1,3 +1,7 @@
+[global]
+# The lint fixtures are test inputs, and every violation in them is deliberate.
+exclude = ["agent-context/scripts/fixtures"]
+
 [MD004]
 style = "dash"
 
