@@ -42,7 +42,7 @@ reviewers judge against. It is not a product to install; the applications below 
 
 ## Contributing
 
-example-context is built by the [Winter Fleet](https://github.com/paul-gross/blizzard), ...
+example-context is built by the [Winter Fleet](https://github.com/c5xlabs/winter-fleet), ...
 
 ## License
 
