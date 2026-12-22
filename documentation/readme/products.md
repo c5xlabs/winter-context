@@ -19,6 +19,7 @@ Sections follow, in this order, before the closing sections:
 | -------------------- | ----------------------------------------------------------------------------------------------------------- |
 | `## ✨ Features`     | Always: a short bulleted list of what it does; a README that introduces several products lists them instead |
 | `## 🚀 Installation` | Always                                                                                                      |
+| `## 🏔️ Quick start`   | A few commands take the reader from installed to a first result                                             |
 | `## ⚙️ Configuration` | It has settings the reader sets: configuration keys, environment variables                                  |
 | `## 🧩 How it works` | Its mechanics are not obvious from the features                                                             |
 | Others               | As the product needs, such as `## ⌨️ Usage` or `## 🧭 Principles`                                            |

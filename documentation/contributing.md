@@ -5,18 +5,20 @@ the forge sends anyone who opens an issue or a pull request.
 
 ## Shape (`wctx:contributing-shape`)
 
-Every Winter repository has a `CONTRIBUTING.md` at its root. The title is `# Contributing`. Sections follow in this
-order:
+Every public Winter repository has a `CONTRIBUTING.md` at its root. The title is `# Contributing`. Sections follow in
+this order:
 
 | Section              | Holds                                                                                                                        |
 | -------------------- | ---------------------------------------------------------------------------------------------------------------------------- |
+| `## Read first`      | Only when a contributor must read guidance before changing something: a link to each, with when to read it                   |
 | `## Delivery`        | The repository's choice for each dimension of [delivery/changes.md](../delivery/changes.md), and why it fits this repository |
 | `## Commit messages` | The commit format and how this repository names its scopes                                                                   |
-| `## Checks`          | Always the uniform paragraph below                                                                                           |
+| `## Checks`          | The uniform paragraph below                                                                                                  |
 
-Every Winter repository's Checks section is the same paragraph. Its verifiability matrix, the list of verification
-methods `winter-canon:/verifiability-matrix.md` requires, lives at `context/verification/matrix.md`: the `verification/`
-domain `winter-canon:/harness-structure.md` gives a harness, in the repository's `context/` harness, routed from
+The Checks section is the same paragraph in every repository but a planning one, which keeps no `context/` and lists its
+commands instead. The repository's verifiability matrix, the list of verification methods
+`winter-canon:/verifiability-matrix.md` requires, lives at `context/verification/matrix.md`: the `verification/` domain
+`winter-canon:/harness-structure.md` gives a harness, in the repository's `context/` harness, routed from
 `context/verification/index.md`. So the paragraph links the same place everywhere:
 
 ```markdown
@@ -26,8 +28,8 @@ lands. Those methods follow winter-canon's
 governs how a repository declares them.
 ```
 
-What a contributor follows while doing the work, such as a procedure, an authoring rule, or a test approach, has one
-home in the agent context or the verifiability matrix, and `CONTRIBUTING.md` links it rather than restating it.
+What a contributor follows while doing the work, such as a procedure or an authoring rule, has one home in the agent
+context, and `CONTRIBUTING.md` links it from `## Read first` rather than restating it.
 
 ## Example
 
