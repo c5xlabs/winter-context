@@ -24,9 +24,19 @@ Within one repository, use ordinary relative links. The exception is a file that
 a `SKILL.md` or an agent definition: a relative path would resolve against the installed copy, so it uses the notation
 even for its own repository's files.
 
-A reference to another extension is a dependency on it, declared under `requires` in `winter-ext.toml`. Adding one is a
+Between extensions, a reference is a dependency, declared under `requires` in `winter-ext.toml`. Adding one is a
 maintainer's decision. A reference that only illustrates the notation carries the marker [linting.md](./linting.md)
 describes instead.
+
+## Direction (`wctx:reference-direction`)
+
+An extension may refer to the Winter products and to the extensions it requires. A product never refers to an extension,
+neither in what it ships nor in its own contributor context: whoever has only that repository must be able to follow
+every reference in it. A path in the notation and a bare rule id such as `wctx:rust-errors` both count, so a product
+doesn't cite the governance it follows. The workspace brings that to the agent.
+
+A product's guidance says what its contributors need in its own words, even where a shared rule says the same. Naming a
+related project by its URL, as a README does, is not a reference in this sense.
 
 ## Canonical names (`wctx:canonical-names`)
 
