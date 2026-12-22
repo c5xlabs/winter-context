@@ -26,3 +26,6 @@ jobs:
       - name: rumdl
         if: ${{ !cancelled() }}
         run: uvx rumdl@0.2.54 check .
+      - name: lint script tests
+        if: ${{ !cancelled() }}
+        run: python3 -m unittest discover -s agent-context/scripts

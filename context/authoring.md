@@ -11,8 +11,16 @@ realization belongs in separately routed language or application guidance, not i
 inside a shared rule. Such a rule may be conditional on a real concern, such as a multi-repository atomic write; it does
 not require applications to invent that concern.
 
-The rules in `delivery/` and `documentation/` are contracts of the Winter suite, and they name the Winter tools, paths,
-and repositories they bind.
+The rules in `agent-context/`, `delivery/`, and `documentation/` are contracts of the Winter suite, and they name the
+Winter tools, paths, and repositories they bind.
+
+## Drafting
+
+`winter-canon:/voice.md` sets the voice. Two habits of a first draft are worth a pass of their own:
+
+- **A second paragraph that restates the first.** If both feel needed, the first is too vague.
+- **Positioning against siblings.** Say what this rule is. Mention a neighbour only when readers would otherwise confuse
+  the two.
 
 ## Rule ids
 

@@ -7,16 +7,17 @@ owns its concrete verification matrix under `winter-canon:/verifiability-matrix.
 
 Run from this repository's worktree root.
 
-| Method                           | Command                         |
-| -------------------------------- | ------------------------------- |
-| `winter-context:markdown-format` | `npx --yes dprint@0.55.2 check` |
-| `winter-context:markdown-lint`   | `uvx rumdl@0.2.54 check .`      |
+| Method                           | Command                                                 |
+| -------------------------------- | ------------------------------------------------------- |
+| `winter-context:markdown-format` | `npx --yes dprint@0.55.2 check`                         |
+| `winter-context:markdown-lint`   | `uvx rumdl@0.2.54 check .`                              |
+| `winter-context:lint-tests`      | `python3 -m unittest discover -s agent-context/scripts` |
 
-[CI](../../.github/workflows/check.yml) runs both on every pull request and on `master`. Change a tool version in both
-files.
+[CI](../../.github/workflows/check.yml) runs all three on every pull request and on `master`. Change a tool version in
+both files. The lint tests need Python 3.11 or later and nothing else.
 
-The tools require network access on first acquisition and use their caches afterward. Formatting is applied with
-`npx --yes dprint@0.55.2 fmt`.
+The markdown tools require network access on first acquisition and use their caches afterward. Formatting is applied
+with `npx --yes dprint@0.55.2 fmt`.
 
 ## Manual testing
 
