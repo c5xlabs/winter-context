@@ -44,6 +44,9 @@ Shared governance does not require these:
 Each protects users who are already on an earlier release. A product adopts one in its own guidance when it has such
 users, and until then their absence is not a gap.
 
+Even without such users, a product may finish a release, from candidate to stable, on a separate branch while its
+default branch takes new work; a branch kept on for later patches is a patch line.
+
 ## Version numbers (`wctx:release-versions`)
 
 Each independently shipped release unit follows Semantic Versioning. Everything released together shares the unit's
