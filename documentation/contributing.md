@@ -13,13 +13,19 @@ this order:
 | `## Read first`      | Only when a contributor must read guidance before changing something: a link to each, with when to read it                   |
 | `## Delivery`        | The repository's choice for each dimension of [delivery/changes.md](../delivery/changes.md), and why it fits this repository |
 | `## Commit messages` | The commit format and how this repository names its scopes                                                                   |
-| `## Checks`          | The uniform paragraph below                                                                                                  |
+| `## Checks`          | The form below for this kind of repository                                                                                   |
 
-The Checks section is the same paragraph in every repository but a planning one, which keeps no `context/` and lists its
-commands instead. The repository's verifiability matrix, the list of verification methods
-`winter-canon:/verifiability-matrix.md` requires, lives at `context/verification/matrix.md`: the `verification/` domain
-`winter-canon:/harness-structure.md` gives a harness, in the repository's `context/` harness, routed from
-`context/verification/index.md`. So the paragraph links the same place everywhere:
+The Checks section takes one of three forms:
+
+- **A planning repository** keeps no `context/`, so it lists its commands.
+- **A Winter product**, which is winter, winter-workspace, or winter-fleet, has only the first sentence of the paragraph
+  below. The rest cites governance the product follows, which `wctx:reference-direction` keeps out of it.
+- **Every other repository** has the whole paragraph.
+
+The repository's verifiability matrix, the list of verification methods `winter-canon:/verifiability-matrix.md`
+requires, lives at `context/verification/matrix.md`: the `verification/` domain `winter-canon:/harness-structure.md`
+gives a harness, in the repository's `context/` harness, routed from `context/verification/index.md`. So the paragraph
+links the same place everywhere:
 
 ```markdown
 A change passes the verification methods in [context/verification/matrix.md](./context/verification/matrix.md) before it
