@@ -32,10 +32,10 @@ pinned release and accepts only that form, so that repository keeps nothing else
 
 ## Media (`wctx:readme-demo-media`)
 
-| Form                     | What the reader gets                                                  | Choose it when                                         |
-| ------------------------ | --------------------------------------------------------------------- | ------------------------------------------------------ |
-| Embedded video           | A player with controls, still until they press play                   | By default                                             |
-| Preview linking to video | A moving GIF or animated PNG; a click opens the video with its player | A few seconds of motion show what the product is about |
+| Form                     | What the reader gets                                                  | Choose it when                                                                     |
+| ------------------------ | --------------------------------------------------------------------- | ---------------------------------------------------------------------------------- |
+| Embedded video           | A player with controls, still until they press play                   | By default                                                                         |
+| Preview linking to video | A moving GIF or animated PNG; a click opens the video with its player | Motion on the page shows what the product is about: a few seconds of it, or a tour |
 
 The video is an H.264 MP4 attached to a comment in a public repository, since an attachment in a private one stays
 private. Drop it into the comment box, or use `gh issue comment --attach`, which posts the comment; the README uses the
@@ -43,28 +43,32 @@ URL that produces. On a line of its own, that URL renders as the player, caption
 file for what it shows. GitHub caps the video at 10 MB in a repository whose owner is on its free plan. An MP4 committed
 to the repository or attached to a release does not play.
 
-Put a preview's link inside a centered paragraph, as below. A Markdown image link that stands alone in its paragraph has
-been seen to render as the video player instead of the preview, so check the rendered page. The line under the image
-tells the reader there is a video to open.
+Put a preview's link inside a centered paragraph, as below, with nothing in that link but the image. GitHub drops the
+preview from a link that also holds text or a line break, and turns a Markdown image link that stands alone in its
+paragraph into the video player. So the line that tells the reader there is a video to open is a second link. Check the
+rendered page either way.
 
 ```html
 <p align="center">
-  <a href="https://github.com/user-attachments/assets/<id>">
-    <picture>
-      <source media="(prefers-reduced-motion: reduce)" srcset="./docs/media/preview-still.png">
-      <img src="./docs/media/preview.png" alt="Two agents fix a bug in separate environments. Opens the video." width="840">
-    </picture>
-    <br>▶ Watch the video
-  </a>
+  <a href="https://github.com/user-attachments/assets/<video>"><img src="https://github.com/user-attachments/assets/<gif>" alt="Two agents fix a bug in separate environments. Opens the video." width="840"></a>
+  <br><a href="https://github.com/user-attachments/assets/<video>">▶ Watch the video</a>
 </p>
 ```
 
-An animated PNG keeps terminal text sharp, and needs the `<picture>` above to hold still for a reader who asks for
-reduced motion. GitHub holds a GIF still for that reader, so a GIF is a plain `<img>` inside the link. Keep either to a
-few megabytes, since every visitor downloads it.
+GitHub holds a GIF still for a reader who asks for reduced motion, so a GIF is a plain `<img>`. An animated PNG keeps
+terminal text sharper, but needs a `<picture>` with a still frame for that reader, and a `<picture>` inside a link to a
+video has not been seen to survive GitHub's rendering. Use a GIF unless the rendered page shows the PNG.
+
+Every visitor downloads the preview, so keep a short one to a few megabytes and a tour under 10 MB.
 
 ## Accessibility (`wctx:readme-demo-accessible`)
 
 The page says in words whatever the demo shows, because a video has no alt text on GitHub. A preview's alt text says
-what happens in it and that it opens the video. A preview plays once, for at most five seconds, and rests on a frame
-worth reading, so that nobody needs to pause it.
+what happens in it and that it opens the video.
+
+A preview takes one of two lengths:
+
+- **A short one** plays once, for at most five seconds, and rests on a frame worth reading, so that nobody needs to
+  pause it.
+- **A tour** loops, and may run a minute or so when the product has several things to show. The page gives no control to
+  pause it, so it always links to the video, which has one, and nothing in it is said only there.
