@@ -61,7 +61,7 @@ repositories expect.
 
 ## Contributing
 
-winter-github is built by the [Winter Fleet](https://github.com/c5xlabs/winter-fleet), ...
+winter-github is built by its maintainers and the agents they run. ...
 
 ## License
 

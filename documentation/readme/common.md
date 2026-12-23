@@ -17,21 +17,29 @@ and dark versions in a `<picture>` when one version would be hard to read on the
 A private repository's README needs only the title and the lede, whatever shape its kind would otherwise take. Every
 other README ends with two closing sections, in this order and without an emoji:
 
-| Section           | Holds                       |
-| ----------------- | --------------------------- |
-| `## Contributing` | The uniform paragraph below |
-| `## License`      | The uniform paragraph below |
+| Section           | Holds                           |
+| ----------------- | ------------------------------- |
+| `## Contributing` | One of the two paragraphs below |
+| `## License`      | The uniform paragraph below     |
 
-Contributor guidance is not in the README; the Contributing section is the same paragraph in every Winter repository,
-with the repository's name, and links its `CONTRIBUTING.md`:
+Contributor guidance is not in the README; the Contributing section is one of two paragraphs, with the repository's
+name, and links its `CONTRIBUTING.md`. Use this one when the Winter Fleet has landed most of the changes on the default
+branch, counting direct pushes as well as pull requests:
 
 ```markdown
 <name> is built by the [Winter Fleet](https://github.com/c5xlabs/winter-fleet), whose agents write and land its changes.
 Ideas and suggestions are very welcome. [CONTRIBUTING.md](./CONTRIBUTING.md) says how a change lands here.
 ```
 
-The License section is the same paragraph too, followed by a line on bundled third-party notices when the repository
-ships them:
+Any other uses this one, even when the fleet lands an occasional change there:
+
+```markdown
+<name> is built by its maintainers and the agents they run. Ideas and suggestions are very welcome.
+[CONTRIBUTING.md](./CONTRIBUTING.md) says how a change lands here.
+```
+
+The License section is the same paragraph everywhere, followed by a line on bundled third-party notices when the
+repository ships them:
 
 ```markdown
 Source-available under the Functional Source License 1.1 (FSL-1.1-ALv2). Each version converts to Apache License 2.0 two

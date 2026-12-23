@@ -23,8 +23,8 @@ Winter are theirs to govern. What is particular to one application stays in that
 
 ## Contributing
 
-winter-context is built by the [Winter Fleet](https://github.com/c5xlabs/winter-fleet), whose agents write and land its
-changes. Ideas and suggestions are very welcome. [CONTRIBUTING.md](./CONTRIBUTING.md) says how a change lands here.
+winter-context is built by its maintainers and the agents they run. Ideas and suggestions are very welcome.
+[CONTRIBUTING.md](./CONTRIBUTING.md) says how a change lands here.
 
 ## License
 
