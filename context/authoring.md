@@ -11,8 +11,8 @@ named for one, such as `standards/rust.md`. A concrete realization belongs in su
 guidance, not in an exception naming one consumer inside a shared rule. A shared rule may be conditional on a real
 concern, such as a multi-repository atomic write; it does not require applications to invent that concern.
 
-The rules in `agent-context/`, `delivery/`, and `documentation/` are contracts of the Winter suite, and they name the
-Winter tools, paths, and repositories they bind.
+The rules in `agent-context/`, `cli/`, `delivery/`, and `documentation/` are contracts of the Winter suite, and they
+name the Winter tools, paths, and repositories they bind.
 
 ## Drafting
 
