@@ -6,3 +6,4 @@ Shared conformance standards for finished changes. Parent: [../index.md](../inde
 | -------------------------------------- | --------------------------------------------------------------------- |
 | [testing/index.md](./testing/index.md) | Adding tests, designing fixtures, or evaluating verification evidence |
 | [rust.md](./rust.md)                   | Writing or reviewing Rust                                             |
+| [typescript.md](./typescript.md)       | Writing or reviewing TypeScript                                       |
