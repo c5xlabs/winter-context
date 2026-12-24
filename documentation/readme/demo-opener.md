@@ -59,7 +59,8 @@ GitHub holds a GIF still for a reader who asks for reduced motion, so a GIF is a
 terminal text sharper, but needs a `<picture>` with a still frame for that reader, and a `<picture>` inside a link to a
 video has not been seen to survive GitHub's rendering. Use a GIF unless the rendered page shows the PNG.
 
-Every visitor downloads the preview, so keep a short one to a few megabytes and a tour under 10 MB.
+Every visitor downloads the preview, so keep a short one to a few megabytes and a tour under 10 MB. A tour is 1680 px
+wide and runs at 12 frames a second.
 
 ## Accessibility (`wctx:readme-demo-accessible`)
 
