@@ -25,8 +25,10 @@ Run bare and misspelled-command probes only at a CLI or group where only a comma
 operand slot could run the command on real data. An option-only or zero-argument form can act when run bare.
 
 Never execute an example. Check it against usage and probe with `--help` only where the parser will treat it as a help
-flag. Help can short-circuit validation. Use parser tests to prove the original arguments select the advertised command
-without running its handler. Workspace's `help_examples_dispatch_to_the_advertised_command` does this;
+flag. Help can short-circuit validation. Prove the original arguments select the advertised command without running its
+handler. Either configure the checker with a parser executable that validates the arguments and prints the selected
+command path, as Workspace does, or pass the examples directly to the production parser in tests, as the launcher does.
+Workspace's `help_examples_dispatch_to_the_advertised_command` also checks the selected path;
 `provision_selects_cleanup_only_when_clean_starts_its_arguments` checks when `clean` is a child or a pattern.
 
 A reviewer judges the rest: whether a summary is true and useful, whether a group's name fits what a person is doing,
