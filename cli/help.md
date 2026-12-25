@@ -83,10 +83,10 @@ Leave out who may run it, what it refuses, and how it works. Those belong to the
 
 ## Examples (`wctx:cli-examples`)
 
-A command has at least one example when it takes two or more arguments, a repeated argument, or a value with a syntax of
-its own, such as a pattern or `KEY=VALUE`. A runnable command below root with children also shows its own invocation.
-Every command with `--dry-run` shows a dry run as its first example, including commands whose preview is
-non-destructive.
+Below root, a command has at least one example when it takes two or more arguments, a repeated argument, or a value with
+a syntax of its own, such as a pattern or `KEY=VALUE`. A runnable command below root with children also shows its own
+invocation. Every command below root with `--dry-run` shows a dry run as its first example, including commands whose
+preview is non-destructive.
 
 Give one to three examples when examples are present. Each is one invocation that the CLI's own parser accepts. Quote
 literal shell operators. Use literal arguments without shell expansion. For example, single-quote `'$PATTERNS'` to pass

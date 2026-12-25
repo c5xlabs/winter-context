@@ -2,6 +2,8 @@
 
 ## Output (`wctx:cli-output`)
 
+For released stream and exit exceptions, see [Existing commands](./conformance.md#existing-commands-wctxcli-adoption).
+
 Stdout carries the result and nothing else. Progress, warnings, prompts, and errors go to stderr. A command that changes
 something says what is now true in a line or two, and names the next command when there is an obvious one. An empty list
 says so in text and is an empty array in JSON; it isn't a failure.
