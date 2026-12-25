@@ -28,8 +28,8 @@ Never execute an example. Check it against usage and probe with `--help` only wh
 flag. Help can short-circuit validation. Prove the original arguments select the advertised command without running its
 handler. Either configure the checker with a parser executable that validates the arguments and prints the selected
 command path, as Workspace does, or pass the examples directly to the production parser in tests, as the launcher does.
-Workspace's `help_examples_dispatch_to_the_advertised_command` also checks the selected path;
-`provision_selects_cleanup_only_when_clean_starts_its_arguments` checks when `clean` is a child or a pattern.
+Record the parser evidence and any limits in the application's verification matrix, including how it distinguishes a
+child command from an operand of the runnable parent.
 
 A reviewer judges the rest: whether a summary is true and useful, whether a group's name fits what a person is doing,
 whether a verb means what the table says, and whether text output says enough.
