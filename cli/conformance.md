@@ -22,7 +22,7 @@ every command, because one written next year has to pass too.
 
 At a command with both forms (`wctx:cli-help-levels`), check the runnable form's examples and walk every listed child.
 Run bare and misspelled-command probes only at a CLI or group where only a command can follow. A misspelling in an
-operand slot could run the command on real data.
+operand slot could run the command on real data. An option-only or zero-argument form can act when run bare.
 
 Never execute an example. Check it against usage and probe with `--help` only where the parser will treat it as a help
 flag. Help can short-circuit validation. Use parser tests to prove the original arguments select the advertised command
