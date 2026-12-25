@@ -14,8 +14,8 @@ it changes whenever the lede does.
 ## Homepage (`wctx:github-homepage`)
 
 A repository that holds one of the products Winter's site introduces, `winter`, `winter-workspace`, or `winter-fleet`,
-sets the site's front page, <https://winter.c5xlabs.com/>, as its homepage. Its README links the product's own page in
-the documentation there. Any other leaves the homepage empty.
+sets the site's front page, <https://winter.c5xlabs.com/>, as its homepage. In the documentation there, the README of
+`winter` links the front page, and the other two link their product's own page. Any other leaves the homepage empty.
 
 ## Topics (`wctx:github-topics`)
 
