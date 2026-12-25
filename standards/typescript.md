@@ -8,6 +8,11 @@ Generated code is free of these rules. So is code that a program only shows or t
 These rules apply to new and changed code. Existing code that breaks them is not by itself a finding against an
 unrelated change.
 
+## Tools and scripts (`wctx:typescript-scripts`)
+
+Repository tools and scripts are written in TypeScript. Shell is only for thin glue around other tools. Existing scripts
+and an application's own language aren't affected.
+
 ## Modules and visibility (`wctx:typescript-modules`)
 
 A concept is a folder. What it keeps to itself is in the concept's `internal/`, or whatever private form the

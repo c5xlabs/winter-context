@@ -1,6 +1,6 @@
 name = "winter-context"
 prefix = "context"
-description = "Engineering governance for the Winter suite — read when designing, building, testing, reviewing, or releasing a Winter application, changing a Winter CLI's commands, help, or errors, setting up, documenting, or presenting a Winter repository on GitHub, authoring a Winter skill, agent, extension entry point, or cross-repository reference, fixing a Markdown lint finding, or resolving a cited wctx: rule id."
+description = "Engineering governance for the Winter suite — read when designing, building, testing, reviewing, or releasing a Winter application, changing a Winter CLI's commands, help, or errors, writing a repository tool or script, setting up, documenting, or presenting a Winter repository on GitHub, authoring a Winter skill, agent, extension entry point, or cross-repository reference, fixing a Markdown lint finding, or resolving a cited wctx: rule id."
 requires = ["winter-canon"]
 load = "lazy"
 
