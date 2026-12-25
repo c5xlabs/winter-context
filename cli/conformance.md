@@ -41,4 +41,6 @@ guidance. Until it does, a reviewer reads the help of each command a change touc
 ## Existing commands (`wctx:cli-adoption`)
 
 The rules bind new and changed commands at once. A released command that departs from them isn't a finding against an
-unrelated change, and it isn't renamed to conform without the maintainer's agreement.
+unrelated change, and it isn't renamed to conform without the maintainer's agreement. Preserve the scope of existing
+authorization flags. If a released `--force` only skips a prompt, retain that meaning alongside `--yes`. Do not let
+either flag override a refusal to make the old spelling fit the new rule.
