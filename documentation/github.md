@@ -2,8 +2,8 @@
 
 A repository's GitHub description and topics are what a reader sees before opening it: in search results, in topic
 listings, and on the organization's front page. The description says what the repository is; the topics are how people
-browsing GitHub for this kind of work find it. The homepage, shown on the repository's own page, links its
-documentation.
+browsing GitHub for this kind of work find it. The homepage, shown on the repository's own page, links the site that
+introduces its product.
 
 ## Description (`wctx:github-description`)
 
@@ -13,9 +13,9 @@ it changes whenever the lede does.
 
 ## Homepage (`wctx:github-homepage`)
 
-A repository whose product has a page on the documentation site that
-[winter-docs](https://github.com/paul-gross/winter-docs) publishes sets that page as its homepage, the same link its
-README gives; winter-docs sets the site itself. Any other leaves the homepage empty.
+A repository that holds one of the products Winter's site introduces, `winter`, `winter-workspace`, or `winter-fleet`,
+sets the site's front page, <https://winter.c5xlabs.com/>, as its homepage. Its README links the product's own page in
+the documentation there. Any other leaves the homepage empty.
 
 ## Topics (`wctx:github-topics`)
 
