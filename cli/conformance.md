@@ -20,10 +20,14 @@ every command, because one written next year has to pass too.
 | A misspelled command, option, and topic each give the error form, a `tip:` line, and code 2                                      | `wctx:cli-errors`, `wctx:cli-exit-codes`       |
 | A bare CLI and a bare group with no runnable form print their help on stdout with code 0                                         | `wctx:cli-exit-codes`                          |
 
+Help must work offline. Redirecting known addresses and proxies does not block other traffic. Proving independence from
+the network requires a separate run with networking disabled. Successful help leaves stderr empty.
+
 At a command with both forms (`wctx:cli-help-levels`), check the runnable form's examples and walk every listed child.
 Run bare and misspelled-command probes only at a CLI or group where only a command can follow. A misspelling in an
 operand slot could run the command on real data. An option-only or zero-argument form can act when run bare. When usage
-leaves the child optional, get parser evidence that the node is a pure group before either probe.
+leaves the child optional or puts an operand first, require parser evidence of a pure group before either probe. Fail
+the check if that evidence is missing.
 
 Never execute an example. Check it against usage and probe with `--help` only where the parser will treat it as a help
 flag. Help can short-circuit validation. Prove the original arguments select the advertised command without running its
@@ -40,6 +44,9 @@ guidance. Until it does, a reviewer reads the help of each command a change touc
 
 ## Existing commands (`wctx:cli-adoption`)
 
-The rules bind new and changed commands at once. A released command that departs from them isn't a finding against an
-unrelated change, and it isn't renamed to conform without the maintainer's agreement. Preserve the scope of existing
-authorization flags as specified in [Common options](./commands.md#common-options-wctxcli-common-options).
+The rules bind new and changed commands at once. Preserve explicit released compatibility contracts and test their exact
+behavior. For example, Workspace records bare help on stderr with exit 2, unknown guides with exit 1 and specific stdout
+prompts in `winter-workspace/context/verification/matrix.md` (`workspace:manual-gates`). A released command that departs
+from them isn't a finding against an unrelated change, and it isn't renamed to conform without the maintainer's
+agreement. Preserve the scope of existing authorization flags as specified in
+[Common options](./commands.md#common-options-wctxcli-common-options).
