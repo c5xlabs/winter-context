@@ -80,8 +80,11 @@ Leave out who may run it, what it refuses, and how it works. Those belong to the
 ## Examples (`wctx:cli-examples`)
 
 A command has at least one example when it takes two or more arguments, a repeated argument, or a value with a syntax of
-its own, such as a pattern or `KEY=VALUE`. A command that can destroy work and has `--dry-run` shows the dry run first.
-One to three examples are enough. Each is a whole command line that the CLI's own parser accepts.
+its own, such as a pattern or `KEY=VALUE`. A runnable command with children also shows its own invocation. Every command
+with `--dry-run` shows a dry run as its first example, including commands whose preview is non-destructive.
+
+Give one to three examples when examples are present. Each is one invocation that the CLI's own parser accepts. Quote
+literal shell operators. Do not use pipelines, redirections, command substitution or command lists.
 
 ## Guides (`wctx:cli-context`)
 
