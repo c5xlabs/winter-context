@@ -18,7 +18,16 @@ every command, because one written next year has to pass too.
 | The common options have their fixed descriptions, and nothing else uses their names                                              | `wctx:cli-common-options`                      |
 | `context`, `context topics`, and every topic listed print; `variables` and `exit-codes` are among them                           | `wctx:cli-context`                             |
 | A misspelled command, option, and topic each give the error form, a `tip:` line, and code 2                                      | `wctx:cli-errors`, `wctx:cli-exit-codes`       |
-| A bare CLI and a bare group print their help on stdout with code 0                                                               | `wctx:cli-exit-codes`                          |
+| A bare CLI and a bare group with no runnable form print their help on stdout with code 0                                         | `wctx:cli-exit-codes`                          |
+
+At a command with both forms (`wctx:cli-help-levels`), check the runnable form's examples and walk every listed child.
+Run bare and misspelled-command probes only at a CLI or group where only a command can follow. A misspelling in an
+operand slot could run the command on real data.
+
+Never execute an example. Check it against usage and probe with `--help` only where the parser will treat it as a help
+flag. Help can short-circuit validation. Use parser tests to prove the original arguments select the advertised command
+without running its handler. Workspace's `help_examples_dispatch_to_the_advertised_command` does this;
+`provision_selects_cleanup_only_when_clean_starts_its_arguments` checks when `clean` is a child or a pattern.
 
 A reviewer judges the rest: whether a summary is true and useful, whether a group's name fits what a person is doing,
 whether a verb means what the table says, and whether text output says enough.

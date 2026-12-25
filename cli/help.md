@@ -20,6 +20,11 @@ Each level holds these parts in this order, and nothing else:
 | `Examples:`              | No                   | No                    | See `wctx:cli-examples`                                      |
 | One pointer line         | To command help      | No                    | To the `context` guide that covers it, if one does           |
 
+A command that also lists subcommands follows the Command column, with the group's command listing between `Usage:` and
+`Arguments:`. Show both forms under one `Usage:` heading. A command slot (`<COMMAND>`) selects a listed child. An
+operand slot takes data: in `winter workspace provision <PATTERNS>...`, a word that doesn't name a child can be an
+environment pattern. Describe the operands and give examples for the runnable form.
+
 The root's pointer line is `Run 'winter hub <COMMAND> --help' for a command's details.`, with the CLI's own name. A
 command's is `For guidance, run 'winter hub context work/prepare'.`
 
