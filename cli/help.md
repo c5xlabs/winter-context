@@ -98,7 +98,8 @@ command lists.
 `context` prints guides built into the executable, so they match its version and work offline.
 
 - `context` alone prints an overview that names the guides to read next.
-- `context topics` lists every guide, one per line, as the command that prints it and when to read it.
+- `context topics` lists every guide except the index itself, one per line, as the command that prints it and when to
+  read it.
 - `context <topic>` prints one guide as Markdown, opening with its title. A guide to one command has that command's path
   as its id, such as `env/create`.
 
