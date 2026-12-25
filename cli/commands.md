@@ -28,21 +28,26 @@ A command released under another name keeps it: see `wctx:cli-stability`.
 An option in this table means the same everywhere and uses the same description. No other option takes its name or its
 short form.
 
-| Option               | Description in help                                                                | Where                                          |
-| -------------------- | ---------------------------------------------------------------------------------- | ---------------------------------------------- |
-| `-h, --help`         | `Print help`                                                                       | Every level                                    |
-| `-V, --version`      | `Print version`                                                                    | Root                                           |
-| `-v, --verbose`      | Says what is reported on stderr                                                    | Root, if the CLI has diagnostics               |
-| `--json`             | `Print the result as one JSON document`, or `Print each event as one line of JSON` | Every command whose result a script could read |
-| `--dry-run`          | `Report what would change, and change nothing`                                     | Every command that can remove several things   |
-| `--yes`              | `Skip the confirmation prompt`                                                     | Every command that asks for confirmation       |
-| `--force`            | Names the refusal it overrides                                                     | Only where there is a refusal to override      |
-| `--limit`            | Says what is counted                                                               | Lists that page                                |
-| `--since`, `--until` | A window that includes its start and excludes its end                              | Reads over time                                |
+| Option               | Description in help                                                                | Where                                                 |
+| -------------------- | ---------------------------------------------------------------------------------- | ----------------------------------------------------- |
+| `-h, --help`         | `Print help`                                                                       | Every level                                           |
+| `-V, --version`      | `Print version`                                                                    | Root                                                  |
+| `-v, --verbose`      | Says what is reported on stderr                                                    | Root, if the CLI has diagnostics                      |
+| `--json`             | `Print the result as one JSON document`, or `Print each event as one line of JSON` | Every command whose result a script could read        |
+| `--dry-run`          | `Report what would change, and change nothing`                                     | Every command that can remove several things          |
+| `--yes`              | `Skip the confirmation prompt`                                                     | Commands that prompt or require explicit confirmation |
+| `--force`            | Names the refusal it overrides or the legacy prompt it skips                       | Refusal overrides and released prompt-only aliases    |
+| `--limit`            | Says what is counted                                                               | Lists that page                                       |
+| `--since`, `--until` | A window that includes its start and excludes its end                              | Reads over time                                       |
 
-`--yes` answers the question a person would be asked. `--force` accepts a loss the command would otherwise refuse, and
-implies `--yes`. A question that gets no answer because standard input has ended is a no: the command exits 1 and names
-the option to give.
+`--yes` answers a confirmation prompt or supplies required authorization when the command never prompts. It never
+overrides a refusal. A new `--force` accepts a loss the command would otherwise refuse and implies `--yes`. A question
+that gets no answer because standard input has ended is a no: the command exits 1 and names the option to give.
+
+If a released `--force` only skips confirmation, keep it as an alias for `--yes`. Neither spelling overrides a refusal.
+
+For a released mixed JSON stream, use `Print the result as JSON after any event lines`. State when the events appear in
+the command description.
 
 A secret is read from standard input or a file. It is never an argument or option, where the process list and shell
 history would keep it.
