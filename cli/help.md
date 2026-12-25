@@ -20,10 +20,13 @@ Each level holds these parts in this order, and nothing else:
 | `Examples:`              | No                   | No                    | See `wctx:cli-examples`                                      |
 | One pointer line         | To command help      | No                    | To the `context` guide that covers it, if one does           |
 
-A command that also lists subcommands follows the Command column, with the group's command listing between `Usage:` and
-`Arguments:`. Show both forms under one `Usage:` heading. A command slot (`<COMMAND>`) selects a listed child. An
-operand slot takes data: in `winter workspace provision <PATTERNS>...`, a word that doesn't name a child can be an
-environment pattern. Describe the operands and give examples for the runnable form.
+The root always follows the Root column. It may have a zero-argument or options-only action alongside a child form. Show
+both usage forms, but keep operands and examples on commands below root.
+
+Below root, a command that also lists subcommands follows the Command column, with the group's command listing between
+`Usage:` and `Arguments:`. Show both forms under one `Usage:` heading. A command slot (`<COMMAND>`) selects a listed
+child. An operand slot takes data: in `winter workspace provision <PATTERNS>...`, a word that doesn't name a child can
+be an environment pattern. Describe the operands and give examples for the runnable form.
 
 The root's pointer line is `Run 'winter hub <COMMAND> --help' for a command's details.`, with the CLI's own name. A
 command's is `For guidance, run 'winter hub context work/prepare'.`
@@ -80,8 +83,9 @@ Leave out who may run it, what it refuses, and how it works. Those belong to the
 ## Examples (`wctx:cli-examples`)
 
 A command has at least one example when it takes two or more arguments, a repeated argument, or a value with a syntax of
-its own, such as a pattern or `KEY=VALUE`. A runnable command with children also shows its own invocation. Every command
-with `--dry-run` shows a dry run as its first example, including commands whose preview is non-destructive.
+its own, such as a pattern or `KEY=VALUE`. A runnable command below root with children also shows its own invocation.
+Every command with `--dry-run` shows a dry run as its first example, including commands whose preview is
+non-destructive.
 
 Give one to three examples when examples are present. Each is one invocation that the CLI's own parser accepts. Quote
 literal shell operators. Do not use pipelines, redirections, command substitution or command lists.
