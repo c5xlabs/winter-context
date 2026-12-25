@@ -30,10 +30,13 @@ Nothing on stderr shows a secret, a stack trace, or an internal type name.
 
 | Code  | Means                                                                                                                      |
 | ----- | -------------------------------------------------------------------------------------------------------------------------- |
-| `0`   | The command did what was asked, including help, and a CLI or command group run with no command, which prints its help      |
+| `0`   | The command succeeded, including help printed by a bare CLI or group that requires a child command                         |
 | `1`   | It failed, was refused, was declined at a prompt, or named something that does not exist, such as an unknown chunk id      |
 | `2`   | The command line is wrong: an unknown command, option, or topic, a value the option does not accept, or a missing argument |
 | `130` | Interrupted, where a command promises to tell that from failure                                                            |
+
+A command with a runnable form follows that form’s rules when no child is named, even if it takes only options or no
+arguments. See [checking mixed forms](./conformance.md).
 
 A command that passes on another program's code says so in its help.
 
